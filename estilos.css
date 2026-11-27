@@ -1,0 +1,85 @@
+/* Estilos generales de la página */
+body {
+    background-color: #f2f2f2; /* Color de fondo gris muy clarito */
+    font-family: Arial, Helvetica, sans-serif; /* Tipografía básica */
+    color: #333333; /* Color del texto */
+}
+
+/* Cabecera (título principal) */
+.cabecera {
+    background-color: #4a7c59; /* Color verde oscuro */
+    color: white; /* Texto en blanco */
+    text-align: center; /* Centrado */
+    padding: 10px;
+}
+
+/* Menú de navegación */
+.menu {
+    text-align: center; /* Centramos los enlaces */
+    font-size: 18px;
+    background-color: white;
+    padding: 10px;
+}
+
+/* Enlaces del menú */
+.menu a {
+    color: #4a7c59; /* Color verde para los enlaces */
+    text-decoration: none; /* Quitamos el subrayado */
+    font-weight: bold;
+}
+
+/* Contenido principal */
+.contenido {
+    background-color: white;
+    width: 80%; /* Ocupa el 80% de la pantalla */
+    margin: 0 auto; /* Centra el bloque (esto a veces se da, si no, te lo quito) */
+    padding: 20px;
+    text-align: justify; /* Justificamos el texto */
+}
+
+/* Títulos h2 dentro del contenido */
+.contenido h2 {
+    color: #4a7c59;
+    text-align: center;
+    text-decoration: underline;
+}
+
+/* Imágenes */
+img {
+    display: block; /* Para que no se mezcle con el texto */
+    margin: 0 auto;
+    border: 2px solid #4a7c59; /* Borde básico */
+}
+
+/* Tablas */
+table {
+    margin: 0 auto; /* Centrar la tabla */
+    background-color: #e6f2e8; /* Fondo verdoso claro */
+}
+
+th {
+    background-color: #4a7c59;
+    color: white;
+}
+
+td, th {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Formulario */
+form {
+    background-color: #e6f2e8;
+    width: 50%;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: left;
+}
+
+/* Pie de página */
+.pie {
+    text-align: center;
+    font-size: 12px;
+    color: #666666;
+    padding: 10px;
+}
